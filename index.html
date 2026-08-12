@@ -1,167 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ShreeJi Notes - Premium Study Material</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ShreeJi Shop — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-    <!-- Welcome Pop-up Modal -->
-    <div class="popup-overlay" id="welcomePopup">
-        <div class="popup-content">
-            <div class="popup-icon"><i class="fas fa-gem"></i></div>
-            <h2>Welcome to ShreeJi Notes</h2>
-            <p>Experience premium, highly-structured study materials designed for your success.</p>
-            <button class="btn btn-primary popup-btn" onclick="closePopup()">Explore Now</button>
-        </div>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">ShreeJi Shop</h1>
+      <nav>
+        <button id="cart-button" aria-label="Open cart">Cart (<span id="cart-count">0</span>)</button>
+      </nav>
     </div>
+  </header>
 
-    <!-- Main Website Wrapper (Matches the reference image card style) -->
-    <div class="main-wrapper">
-        
-        <!-- Header -->
-        <header class="navbar">
-            <div class="logo">
-                <i class="fas fa-chart-line icon-logo"></i> SHREEJI NOTES
-            </div>
-            <nav class="nav-links">
-                <a href="index.html" class="active">Home</a>
-                <a href="#products">Products</a>
-                <a href="#about">About</a>
-                <a href="#pages">Pages</a>
-            </nav>
-            <div class="nav-actions">
-                <a href="#" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
-                <a href="#" class="btn btn-primary">Sign In</a>
-            </div>
-        </header>
+  <main class="container">
+    <section id="products" class="products-grid" aria-live="polite">
+      <!-- Products rendered by js/products.js -->
+    </section>
+  </main>
 
-        <!-- Hero Section -->
-        <section class="hero-section">
-            <div class="hero-content">
-                <h1>Elevate Your Academic Journey</h1>
-                <p>Experience education in its purest form. High-quality premium notes, derivations, and exam-oriented materials designed to boost your performance instantly.</p>
-                <div class="hero-buttons">
-                    <a href="#products" class="btn btn-primary">Shop Now</a>
-                    <a href="#" class="btn btn-outline">Learn More</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <i class="fas fa-user-graduate hero-illustration"></i>
-            </div>
-        </section>
-
-        <!-- Featured Products -->
-        <section class="section" id="products">
-            <div class="section-header">
-                <h2>Featured Notes</h2>
-                <a href="#" class="btn btn-primary btn-sm">See All Products</a>
-            </div>
-            
-            <div class="product-grid">
-                <!-- Product Card 1 -->
-                <a href="product.html" class="product-card">
-                    <div class="product-img-box">
-                        <img src="a875079c-c23f-4c07-917e-b84aebb0e467.jpg" alt="Zoology Notes">
-                    </div>
-                    <div class="product-info">
-                        <span class="category">MLSU BSc BEd 2nd Year</span>
-                        <h3>Zoology All Papers</h3>
-                        <p class="price">₹49.00 <span class="old-price">₹299.00</span></p>
-                    </div>
-                </a>
-
-                <!-- Product Card 2 -->
-                <a href="product.html" class="product-card">
-                    <div class="product-img-box">
-                        <img src="aedba44f-73fb-4d24-a694-fe04cc70637d.jpg" alt="Botany Notes">
-                    </div>
-                    <div class="product-info">
-                        <span class="category">MLSU BSc BEd 2nd Year</span>
-                        <h3>Botany All Papers</h3>
-                        <p class="price">₹49.00 <span class="old-price">₹299.00</span></p>
-                    </div>
-                </a>
-
-                <!-- Product Card 3 -->
-                <a href="product.html" class="product-card">
-                    <div class="product-img-box">
-                        <img src="12.jpg" alt="Chemistry Notes">
-                    </div>
-                    <div class="product-info">
-                        <span class="category">MLSU BSc BEd 2nd Year</span>
-                        <h3>Chemistry All Papers</h3>
-                        <p class="price">₹49.00 <span class="old-price">₹299.00</span></p>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <!-- Categories -->
-        <section class="section">
-            <div class="section-header">
-                <h2>Shop By Category</h2>
-                <div class="slider-arrows">
-                    <i class="fas fa-arrow-circle-left"></i>
-                    <i class="fas fa-arrow-circle-right"></i>
-                </div>
-            </div>
-            
-            <div class="category-grid">
-                <div class="category-card">
-                    <h3>Science Streams</h3>
-                    <p>Zoology, Botany, Chemistry and Physics notes formatted for easy revision.</p>
-                    <a href="#" class="view-link">View Notes <i class="fas fa-chevron-right"></i></a>
-                    <i class="fas fa-flask cat-bg-icon"></i>
-                </div>
-                <div class="category-card">
-                    <h3>Arts & Humanities</h3>
-                    <p>History, Geography, and Polity notes with detailed structured points.</p>
-                    <a href="#" class="view-link">View Notes <i class="fas fa-chevron-right"></i></a>
-                    <i class="fas fa-landmark cat-bg-icon"></i>
-                </div>
-                <div class="category-card">
-                    <h3>Competitive Exams</h3>
-                    <p>Short-tricks, formulas, and previous year crisp analysis for cracking exams.</p>
-                    <a href="#" class="view-link">View Notes <i class="fas fa-chevron-right"></i></a>
-                    <i class="fas fa-trophy cat-bg-icon"></i>
-                </div>
-            </div>
-        </section>
-
-        <!-- Features / Benefits Banner -->
-        <section class="benefits-banner">
-            <h2>Experience Streamlined Learning With ShreeJi</h2>
-            <div class="benefits-grid">
-                <div class="benefit-item">
-                    <i class="fas fa-download"></i>
-                    <h4>Instant Delivery</h4>
-                    <p>Get immediate digital access to PDF files right after successful payment.</p>
-                </div>
-                <div class="benefit-item">
-                    <i class="fas fa-check-circle"></i>
-                    <h4>Premium Quality</h4>
-                    <p>Well-structured, exam-oriented, and highly curated content by experts.</p>
-                </div>
-                <div class="benefit-item">
-                    <i class="fas fa-shield-alt"></i>
-                    <h4>Secure Platform</h4>
-                    <p>100% encrypted checkout protection supported by leading gateways.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer inside wrapper -->
-        <footer class="clean-footer">
-            <p>&copy; 2026 ShreeJi Notes. Designed with premium aesthetics.</p>
-        </footer>
-
+  <div id="cart-modal" class="cart-modal" hidden>
+    <div class="cart-panel">
+      <button id="close-cart" class="close">×</button>
+      <h2>Your cart</h2>
+      <div id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: ₹<span id="cart-total">0.00</span></div>
+        <button id="checkout-button" class="primary">Checkout (Demo)</button>
+      </div>
     </div>
+  </div>
 
-    <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container">© ShreeJi Shop — Demo e‑commerce site</div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
 </body>
 </html>
